@@ -2,6 +2,10 @@
 
 > **Reverse-engineered documentation of Meta Workplace Android's `pre_login_info` endpoint — identifier resolution, SSO detection, payload structure & header analysis.**
 
+```
+    Workplace - Version : 585.0.0.43.54
+```
+
 ---
 
 ## Overview
