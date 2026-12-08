@@ -139,3 +139,56 @@ if __name__ == "__main__":
     target = sys.argv[1] if len(sys.argv) > 1 else input("Email/identifier: ").strip()
     flow   = sys.argv[2] if len(sys.argv) > 2 else "LOGIN"
     pre_login_info(target, flow)
+
+
+
+"""
+import requests
+
+url = "https://graph.workplace.com/at_work/pre_login_info"
+
+payload = {
+  'supports_sso_registration': "true",
+  'supports_non_business_email': "true",
+  'supports_needs_password_reset_url': "true",
+  'device_id': "627f6d55-f14c-4199-bffe-1624c28f6c67",
+  'identifier': "OxE8@gmail.com",
+  'identifier_type': "email",
+  'pre_login_flow_type': "SIGNUP",
+  'locale': "en_US",
+  'client_country_code': "BD",
+  'fb_api_req_friendly_name': "at_work_pre_login_info",
+  'fb_api_caller_class': "WorkPreLoginInfoManager",
+  'access_token': "1442593136019356|b10f10a8f07b7eb4fe37065fc16cce1b"
+}
+
+headers = {
+  'User-Agent': "[FBAN/AtWorkForAndroid;FBAV/585.0.0.43.54;FBBV/1100628297;FBDM/{density=2.0,width=720,height=1601};FBLC/en_US;FBRV/0;FBCR/Banglalink;FBMF/Xiaomi;FBBD/Redmi;FBPN/com.facebook.work;FBDV/220333QAG;FBSV/13;FBOP/1;FBCA/arm64-v8a:;]",
+  'Accept-Encoding': "gzip, deflate",
+  'x-fb-request-analytics-tags': "{\"network_tags\":{\"product\":\"1442593136019356\",\"purpose\":\"none\",\"retry_attempt\":\"0\"},\"application_tags\":\"unknown\"}",
+  'priority': "u=3, i",
+  'authorization': "OAuth null",
+  'x-fb-rmd': "state=NO_MATCH",
+  'x-fb-connection-quality': "EXCELLENT",
+  'x-fb-friendly-name': "at_work_pre_login_info",
+  'x-zero-f-device-id': "47ae5366-aa65-445d-8e05-b3b119ea63c7",
+  'x-fb-net-hni': "47003",
+  'x-fb-sim-hni': "47003",
+  'x-meta-zca2': "AkO44wwBfEmXw1cHDj0_uFVXp3c6SwO_n1prcYHpyLBnBA7XApePzySj15_tnIuFdy71Rrwm_04TGekm1kgL4GzR1X-tZVGDhhK-380gO38qEVSAfg",
+  'content-encoding': "gzip",
+  'x-zero-eh': "664c0faaac849cb891d0a261fbb72a12",
+  'app-scope-id-header': "627f6d55-f14c-4199-bffe-1624c28f6c67",
+  'x-fb-connection-type': "WIFI",
+  'x-meta-zca': "empty_token",
+  'x-fb-device-group': "1432",
+  'x-tigon-is-retry': "False",
+  'x-fb-http-engine': "Tigon/Liger",
+  'x-fb-client-ip': "True",
+  'x-fb-server-cluster': "True",
+  'x-fb-conn-uuid-client': "VF7ioVPKfuY3Fh2/AJWAJg=="
+}
+
+response = requests.post(url, data=payload, headers=headers)
+
+print(response.text)
+"""
